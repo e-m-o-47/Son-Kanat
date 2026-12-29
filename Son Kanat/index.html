@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Son Kanat — Yok Olmuş ve Tükenmekte Olan Kuşlar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#">
+    <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 26C10 15 18 7 29 4c-2 11-9 19-20 22l-5 2z" fill="#5e7d5b"/><path d="M4 27C11 20 18 13 28 5" stroke="#fffaf0" stroke-width="1.6" stroke-linecap="round"/></svg>
+    Son Kanat
+  </a>
+  <nav>
+    <a href="#turler">Türler</a>
+    <a href="#zaman">Zaman</a>
+    <a href="#oyun">Oyun</a>
+    <a href="#eylem">Koruma</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="sun" aria-hidden="true"></div>
+  <div id="feathers" aria-hidden="true"></div>
+  <div class="ht">
+    <p class="eye hero-anim" style="--step:0">
+      <span class="sound-wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      Sessizleşen gökyüzü
+    </p>
+    <h1>
+      <span class="line-mask"><span class="line-inner" style="--step:1">Sesleri hâlâ</span></span>
+      <span class="line-mask">
+        <span class="line-inner" style="--step:2">
+          <em>hatırlanıyor.</em>
+          <svg class="hero-bird-mark" viewBox="0 0 36 22" fill="none" aria-hidden="true">
+            <path d="M2 15C8 9 14 11 18 15C22 9 28 6 34 8C28 11 23 14 18 19C14 15 8 14 2 15Z" fill="currentColor"/>
+          </svg>
+        </span>
+      </span>
+    </h1>
+    <p class="lead hero-anim" style="--step:3">Bazıları artık yalnızca müze vitrinlerinde ve eski ses kayıtlarında; bazıları ise son bireyleriyle hâlâ hayatta. Bir kuşa dokun, hikâyesini oku ve kaydı varsa sesini dinle.</p>
+    <div class="hero-cta hero-anim" style="--step:4">
+      <a class="btn" href="#turler">
+        <span>Kuşları keşfet</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+  <div class="polas" id="polas" aria-hidden="true"></div>
+</section>
+
+<section class="guide" id="rehber">
+  <h2>Kırmızı Liste nedir?</h2>
+  <p class="sub">Dünya Doğa ve Doğal Kaynakları Koruma Birliği (IUCN), türlerin yok olma riskini sınıflandırır. Bir kutuya dokunarak listeyi süzebilirsin.</p>
+  <div class="gl" id="gl"></div>
+</section>
+
+<section class="birds" id="turler">
+  <div class="grid" id="grid"></div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="sec tl" id="zaman">
+  <h2>Zaman çizelgesi</h2>
+  <p class="sub">Yüzyıllar içinde yitirdiklerimiz ve koruma sayesinde geri dönen birkaç umut hikâyesi.</p>
+  <ol class="line" id="line"></ol>
+</section>
+
+<section class="sec why">
+  <h2>Neden yok oluyorlar?</h2>
+  <p class="sub">Neredeyse her hikâyenin ardında insan etkisi var — ve bu yüzden çözümü de yine bizde.</p>
+  <div class="wg" id="wg"></div>
+</section>
+
+<section class="sec quiz" id="oyun">
+  <h2>Kuşu tanı</h2>
+  <p class="sub">Fotoğrafa bak, hangi tür olduğunu tahmin et.</p>
+  <div class="qc" id="qc"></div>
+</section>
+
+<section class="sec law" id="yasa">
+  <h2>Avlanması yasak kuşlar</h2>
+  <p class="sub">Türkiye’de yaban kuşlarının büyük bölümü koruma altındadır; vurulmaları, yakalanmaları ve yuvalarına zarar verilmesi yasaktır.</p>
+  <div class="steps">
+    <div><b>1</b><h3>İki ayrı liste</h3><p>Merkez Av Komisyonu her yıl yalnızca sınırlı sayıda av kuşunu ve av takvimini belirler; geri kalan tüm yaban kuşları yıl boyunca yasaktır.</p></div>
+    <div><b>2</b><h3>Tarım ve Orman Bakanlığı</h3><p>Doğa Koruma ve Milli Parklar Genel Müdürlüğü, avlanması yasak türlerin listesini ve her tür için ödenecek tazminat bedelini yayımlar.</p></div>
+    <div><b>3</b><h3>Para cezası + tazminat</h3><p>Yasak bir kuşu öldüren kişi, idari para cezasının yanında türün ekolojik değerine göre belirlenen tazminatı da öder; tüfeğine ve belgesine el konur.</p></div>
+  </div>
+  <h3 class="lt">Örnek tazminat tutarları <span>(birey başına, 2025–2026 tarifesi)</span></h3>
+  <div class="rows" id="rows"></div>
+  <p class="note">* Listede yer almayan diğer tüm avı yasak kuş türleri için birey başına en az <strong>2.000 TL</strong> tazminat uygulanır. Yaban hayatına yönelik ihlalleri <strong>112 Acil Çağrı Merkezi</strong>’ne ya da <a href="https://www.tarimorman.gov.tr/DKMP" target="_blank" rel="noopener">Doğa Koruma ve Milli Parklar Genel Müdürlüğü</a>’ne bildirebilirsin.</p>
+
+  <div class="law-facts" id="law-facts">
+    <h3 class="lt">Biliyor muydunuz? <span>Dünyadan ilginç koruma yasaları ve cezaları</span></h3>
+    <div class="lf-grid">
+      <article class="lf-card">
+        <div>
+          <span class="lf-tag">Birleşik Krallık · Sessiz Kuğu</span>
+          <h4>Açık sulardaki işaretsiz kuğular Kral’a aittir</h4>
+          <p>12. yüzyıldan bu yana süregelen kraliyet imtiyazı gereği İngiltere’deki açık sularda yaşayan ve üzerinde başka bir kuruma ait işaret bulunmayan tüm sessiz kuğular Birleşik Krallık Tacı’na aittir. Her yıl temmuz ayında Thames Nehri’nde düzenlenen <em>Swan Upping</em> töreninde kraliyet görevlileri kuğuların sağlık kontrolünü yapar.</p>
+        </div>
+        <div class="lf-pen"><strong>Yasal Ceza:</strong> 1981 Yaban Hayatı Yasası kapsamında kuğuları öldürmek, yaralamak veya yumurta ve yuvalarına zarar vermek suçtur; 6 aya kadar hapis ve yüksek para cezası uygulanır.</div>
+      </article>
+
+      <article class="lf-card">
+        <div>
+          <span class="lf-tag">ABD · Kel ve Kaya Kartalı</span>
+          <h4>Yere düşmüş tek bir tüyünü bile saklamak yasak</h4>
+          <p>ABD’de kel kartal ve kaya kartalı yalnızca avlanmaya karşı değil, doğada yere düşmüş tek bir tüyünü, yumurta kabuğunu ya da yuvasını izinsiz alıp saklamaya karşı da federal yasayla korunur (yalnızca federal olarak tanınan yerli kabilelerin dini tören izinleri istisnadır).</p>
+        </div>
+        <div class="lf-pen"><strong>Yasal Ceza:</strong> İlk ihlalde 100.000 dolara kadar para cezası ve 1 yıla kadar hapis; ağır suç kapsamındaki tekrar veya ticari ihlallerde 250.000 dolara kadar para cezası ve 2 yıla kadar hapis verilir.</div>
+      </article>
+
+      <article class="lf-card">
+        <div>
+          <span class="lf-tag">Yeni Zelanda · Kivi</span>
+          <h4>Özel mülk arazilerinde bile mutlak koruma</h4>
+          <p>Yeni Zelanda’nın ulusal simgesi olan uçamayan kivi kuşları ve ülkeye özgü yerli kuşların büyük çoğunluğu, 1953 tarihli Yaban Hayatı Yasası kapsamında kamusal alanların yanı sıra kişilere ait özel mülk arazilerinde bile mutlak koruma altındadır.</p>
+        </div>
+        <div class="lf-pen"><strong>Yasal Ceza:</strong> Koruma altındaki yerli kuşları öldürmenin cezası 2 yıla kadar hapis veya 100.000 Yeni Zelanda dolarına kadar para cezasıdır.</div>
+      </article>
+
+      <article class="lf-card">
+        <div>
+          <span class="lf-tag">Türkiye · 4915 Sayılı Kanun</span>
+          <h4>Tazminatın yanında hapis ve belge iptali</h4>
+          <p>Türkiye’de avlanması yasak olan yaban kuşlarına yönelik ihlallerde yalnızca idari para cezası ve yüksek tür tazminatları uygulanmaz; av tüfeği ile av araçlarına el konulur ve kişinin avcılık belgesi iptal edilir.</p>
+        </div>
+        <div class="lf-pen"><strong>Yasal Ceza:</strong> Fiilin avlanması yasak bir türün neslini veya ekolojik dengeyi tehlikeye düşürmesi hâlinde 2 yıldan 5 yıla kadar hapis cezası öngörülür.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec act" id="eylem">
+  <h2>Ne yapabiliriz?</h2>
+  <p class="sub">Kuşları korumak uzak adalarda başlamıyor; yaşadığımız yerde atılan küçük adımlarla başlıyor.</p>
+  <div class="ag">
+    <div><b>01</b><h3>Pencereleri görünür kıl</h3><p>Cam yansımaları her yıl milyonlarca kuşun ölümüne yol açar. Camlara ince çıkartmalar veya şeritler yapıştırmak çarpmaları azaltır.</p></div>
+    <div><b>02</b><h3>Kedileri içeride tut</h3><p>Evcil kediler özellikle göç ve yavrulama dönemlerinde bahçe ve ada kuşları için en büyük avcılardandır.</p></div>
+    <div><b>03</b><h3>Sulak alanları savun</h3><p>Göçmen kuşların mola verdiği sulak alanları ve yaşlı ağaçları koruyan yerel doğa girişimlerini destekle.</p></div>
+    <div><b>04</b><h3>Gözlemlerini paylaş</h3><p>eBird ve iNaturalist gibi platformlara girdiğin her kuş gözlemi, bilim insanlarının popülasyon değişimlerini izlemesine yardım eder.</p></div>
+  </div>
+</section>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="mb" id="mbg"></div>
+  <article class="sheet">
+    <button class="mx" id="mx" aria-label="Kapat">×</button>
+    <figure><img id="mi" alt=""><figcaption id="mc"></figcaption></figure>
+    <div class="mtxt">
+      <span class="badge" id="mbd"></span>
+      <h2 id="mt"></h2>
+      <p class="lat" id="ml"></p>
+      <dl>
+        <div><dt>Yaşam alanı</dt><dd id="my"></dd></div>
+        <div><dt>Durum</dt><dd id="mz"></dd></div>
+      </dl>
+      <p id="mh"></p>
+      <div class="life" id="lf">
+        <h4>Doğadaki yaşamı</h4>
+        <p id="ly"></p>
+        <ul>
+          <li style="--i:0"><span>Beslenme</span><em id="lb"></em></li>
+          <li style="--i:1"><span>Yuva</span><em id="ln"></em></li>
+          <li style="--i:2"><span>Boyut</span><em id="lo"></em></li>
+        </ul>
+      </div>
+      <div class="fact" id="mf"></div>
+      <div class="audio" id="au"></div>
+      <div class="links">
+        <a id="mw" target="_blank" rel="noopener">Wikipedia →</a>
+        <a id="mxc" target="_blank" rel="noopener">Xeno-canto ses arşivi →</a>
+      </div>
+    </div>
+  </article>
+</div>
+
+<footer>Fotoğraflar: Wikipedia &amp; Wikimedia Commons · Sesler: Wikimedia Commons &amp; Xeno-canto · Koruma durumu: IUCN Red List</footer>
+<script src="script.js"></script>
+</body>
+</html>
